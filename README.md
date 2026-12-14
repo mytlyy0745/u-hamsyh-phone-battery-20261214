@@ -7,9 +7,9 @@
 One short line, in the voice of a phone battery at its last 3%, summing up
 every choice that led here:
 
-> Nine snoozed alarms, charger 'somewhere,' your ex's story twice — at 3%, I'm not dying. This is my notice.
+> Nine snoozed alarms, full brightness, your ex's story twice — at 3%, I'm not dying. This is my notice.
 
-106 characters, 18 words.
+102 characters, 18 words.
 
 ## Run
 
